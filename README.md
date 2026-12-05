@@ -1,0 +1,1 @@
+# aksemsettin-kat-plani
